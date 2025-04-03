@@ -10,8 +10,8 @@ To make your scripts available at install time, use this directory layout:
 
 ```
 📁 ISO_ROOT/
-├── Autounattend.xml               ← 🟢 Must be at the root of the ISO or USB
 ├── sources/
+│   ├── Autounattend.xml           ← 🟢 Must be placed inside the sources folder
 │   └── $OEM$/
 │       └── $$/
 │           └── Scripts/           ← 📁 Only needed if you want to run scripts locally
@@ -21,14 +21,13 @@ To make your scripts available at install time, use this directory layout:
 ```
 > Anything inside `$$` is copied into `C:\Windows\` during installation.
 
----
 
 ## 🧪 Using the Provided XML
 
 Instead of creating your own XML manually, just upload and use the one included in this repository:  
-📄 [`autounattend.xml`](../autounattend.xml) 
+📄 [`Autounattend.xml`](https://github.com/lotusflowr/windows-debloat/blob/main/Autounattend.xml)
 
-If you're not familiar with XML structure to make one yourself, you can reuse the provided [`autounattend.xml`](../autounattend.xml) file by uploading it to [schneegans.de's generator](https://schneegans.de/windows/unattend-generator/) to modify the scripts and other things.
+You can also directly edit the interesting parts through [schneegans.de's generator](https://schneegans.de/windows/unattend-generator/).
 
 ---
 
@@ -36,7 +35,7 @@ If you're not familiar with XML structure to make one yourself, you can reuse th
 
 You can apply changes to your Windows ISO using several methods.
 
-### 🧰 Default Method: Manual ISO Editing (Windows 10/11)
+### 🧰 Default Method: Manual ISO Editing
 
 This is the simplest way to inject `Autounattend.xml` and custom script folders.
 
@@ -46,9 +45,11 @@ This is the simplest way to inject `Autounattend.xml` and custom script folders.
    - `$OEM$\$$\Scripts\` if running scripts locally (copied to `C:\Windows\Scripts`)
 3. Use a tool like [Rufus](https://rufus.ie/) to recreate or burn the ISO/USB.
 
-> ⚠️ Important: Keep original boot files and structure intact to ensure boot compatibility.
+> ⚠️ Important: Keep original boot files and structure (e.g. `bootmgr`, `efi`) intact to ensure boot compatibility.
+
+---
 
 ### 💡 Other Options
 
-- **[NTLite](https://www.ntlite.com/)** — GUI tool for customizing and rebuilding Windows ISOs  
+- **NTLite** — GUI tool for customizing and rebuilding Windows ISOs  
   Injects `Autounattend.xml`, registry keys, and integrates drivers or updates.
