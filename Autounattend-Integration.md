@@ -25,7 +25,7 @@ To make your scripts available at install time, use this directory layout:
 ## 🧪 Using the Provided XML
 
 Instead of creating your own XML manually, just upload and use the one included in this repository:  
-📄 [`Autounattend.xml`](https://github.com/lotusflowr/windows-debloat/blob/main/Autounattend.xml)
+📄 [`Autounattend.xml`](https://github.com/lotusflowr/windows-debloat-automated/blob/main/Autounattend.xml)
 
 You can also directly edit the interesting parts through [schneegans.de's generator](https://schneegans.de/windows/unattend-generator/).
 
