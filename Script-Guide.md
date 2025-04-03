@@ -67,7 +67,7 @@ All scripts are **idempotent** (safe to re-run) and follow consistent naming and
 
 ## CTT_Winutil.ps1
 
-- Executes a patched version of [Chris Titus Tech’s WinUtil](https://github.com/ChrisTitusTech/winutil).
+- Executes a patched version of [Chris Titus Tech’s WinUtil](https://github.com/ChrisTitusTech/winutil) that exists after applying Tweaks.
 - Automatically skips software installation features bug. (Workaround is a direct implementation of by Obegg in [#1866](https://github.com/ChrisTitusTech/winutil/issues/1866#issuecomment-2072233020))
 - Applies only safe system tweaks from your preconfigured JSON.
 
