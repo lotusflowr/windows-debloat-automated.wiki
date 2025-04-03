@@ -66,6 +66,28 @@ To customize:
 3. Click the ⚙️ gear icon in the top-right and export your config as JSON.
 4. Replace the `$configJson` block below with your exported content.
 
+Make sure to wrap your JSON as a multi-line string inside `@' ... '@`:
+```powershell
+$configJson = @'
+{
+  "WPFFeature": [
+    "WPFFeatureDisableSearchSuggestions"
+  ],
+  "WPFInstall": [],
+  "Install": [],
+  "WPFTweaks": [
+    "WPFTweaksRemoveHomeGallery",
+    "WPFTweaksDVR",
+    "WPFTweaksEdgeDebloat",
+    "WPFTweaksConsumerFeatures",
+    "WPFTweaksDisableipsix",
+    "WPFTweaksHome",
+    "WPFTweaksDisableBGapps",
+    "WPFTweaksStorage"
+  ]
+}
+'@
+```
 ---
 
 ## Running Individual Scripts
