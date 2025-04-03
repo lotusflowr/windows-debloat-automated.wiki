@@ -6,7 +6,6 @@ This suite fully supports Windows automation using `Autounattend.xml`. You can r
 
 ## 🗂 ISO Structure Example
 
-
 To make your scripts available at install time, use this directory layout:
 
 ```
@@ -33,13 +32,6 @@ If you're not familiar with XML structure, **you can simply upload this file int
 
 ---
 
-Yes — absolutely! If you're not trying to automate the process or preserve boot metadata exactly, **manually mounting and rebuilding the ISO works just fine**, especially for:
-
-- Small edits (e.g. adding `Autounattend.xml`)
-- Custom `\$OEM$\$$\Scripts` structure
-
----
-
 ## 🛠 Repackaging Your ISO
 
 You can apply changes to your Windows ISO using several methods.
@@ -55,8 +47,6 @@ This is the simplest way to inject `Autounattend.xml` and custom script folders.
 3. Use a tool like [Rufus](https://rufus.ie/) or [UltraISO](https://www.ultraiso.com/) to recreate or burn the ISO/USB.
 
 > ⚠️ Important: Keep original boot files and structure (e.g. `bootmgr`, `efi`) intact to ensure boot compatibility.
-
----
 
 ### 💡 Other Options
 
