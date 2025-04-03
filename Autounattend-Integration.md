@@ -21,14 +21,13 @@ To make your scripts available at install time, use this directory layout:
 ```
 
 Anything inside `$$` is copied into `C:\Windows\` during installation.
-l.
 
 ---
 
 ## 🧪 Using the Provided XML
 
 Instead of creating your own XML manually, just upload and use the one included in this repository:  
-📄 [`Autounattend.xml`](../Autounattend.xml) to 
+📄 [`Autounattend.xml`](../Autounattend.xml) 
 
 If you're not familiar with XML structure, **you can simply upload this file into your ISO** as described above and customize the paths or behavior later using [schneegans.de's generator](https://schneegans.de/windows/unattend-generator/).
 
