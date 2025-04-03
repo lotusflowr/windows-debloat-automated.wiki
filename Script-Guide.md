@@ -51,7 +51,7 @@ All scripts are **idempotent** (safe to re-run) and follow consistent naming and
 ## WindowsOptimizer.ps1
 
 - Downloads the latest version of [hellzerg/optimizer](https://github.com/hellzerg/optimizer).
-- Injects version-specific JSON config (auto-detects Windows 10 vs 11).
+- Injects version-specific JSON config (auto-detects Windows 10 vs 11). Consult their [Automation.md](https://github.com/hellzerg/optimizer/blob/master/AUTOMATION.md) to create your own.
 - Runs it silently and cleans up afterward.
 - Includes integration with previously selected tweaks.
 
@@ -68,7 +68,7 @@ All scripts are **idempotent** (safe to re-run) and follow consistent naming and
 ## CTT_Winutil.ps1
 
 - Executes a patched version of [Chris Titus Tech’s WinUtil](https://github.com/ChrisTitusTech/winutil).
-- Automatically skips software installation features.
+- Automatically skips software installation features bug. (Workaround is a direct implementation of by Obegg in [#1866](https://github.com/ChrisTitusTech/winutil/issues/1866#issuecomment-2072233020))
 - Applies only safe system tweaks from your preconfigured JSON.
 
 ---
