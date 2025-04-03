@@ -75,3 +75,4 @@ All scripts are **idempotent** (safe to re-run) and follow consistent naming and
 
 You can run these scripts individually or combine them for full deployment.
 Each script logs actions in `%TEMP%` and is safe to execute in any order.
+📄 See the [[Logging-Reference]] page for log file names and troubleshooting tips.
