@@ -13,7 +13,8 @@ Designed for both manual use and full automation using Autounattend.xml, these s
 
 ## 📄 Key Documentation Pages
 
-- [Autounattend Setup](./Autounattend-Setup) — Unattended install structure and how to run scripts after setup
-- [Script Guide](./Script-Guide) — Description of each PowerShell script
-- [Customization](./Customization) — Tweaking Optimizer, winget apps, and config templates
-- [Troubleshooting](./Troubleshooting) — Logs, known issues, re-running scripts
+- [[Autounattend-Setup]] — Unattended install structure and how to run scripts after setup — Unattended install structure and how to run scripts after setup
+- [[Script-Guide]] — Description of each PowerShell script — Description of each PowerShell script
+- [[Customization]] — Tweaking Optimizer, winget apps, and config templates — Tweaking Optimizer, winget apps, and config templates
+- [[Troubleshooting]] — Logs, known issues, re-running scripts — Logs, known issues, re-running scripts
+- [[Logging-Reference]] — All script logs, filenames, and tips for debugging
