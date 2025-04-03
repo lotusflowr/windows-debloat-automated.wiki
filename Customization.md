@@ -76,15 +76,9 @@ $configJson = @'
   "WPFInstall": [],
   "Install": [],
   "WPFTweaks": [
-    "WPFTweaksRemoveHomeGallery",
-    "WPFTweaksDVR",
     "WPFTweaksEdgeDebloat",
     "WPFTweaksConsumerFeatures",
-    "WPFTweaksDisableipsix",
-    "WPFTweaksHome",
-    "WPFTweaksDisableBGapps",
-    "WPFTweaksStorage"
-  ]
+    "WPFTweaksDisableipsix"
 }
 '@
 ```
