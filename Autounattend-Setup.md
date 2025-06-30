@@ -51,5 +51,5 @@ This is the simplest way to inject `Autounattend.xml` and custom script folders.
 
 ### 💡 Other Options
 
-- **[NTLite](https://www.ntlite.com/** — GUI tool for customizing and rebuilding Windows ISOs  
+- **[NTLite](https://www.ntlite.com/)** — GUI tool for customizing and rebuilding Windows ISOs  
   Injects `Autounattend.xml`, registry keys, and integrates drivers or updates.
